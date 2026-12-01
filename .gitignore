@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+.open-next/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+npm-debug.log*
+
+.backup-v1/
+
+# Private build brief — not part of the app
+*.pdf
